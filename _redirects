@@ -1,0 +1,2 @@
+http://metaflux-ao.netlify.app/* https://metaflux-ao.netlify.app/:splat 301!
+/index.html / 301!
