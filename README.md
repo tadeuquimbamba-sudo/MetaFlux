@@ -53,3 +53,8 @@ WhatsApp: 928 379 657 · casiartsolucoes.ao@gmail.com
 
 ## Licença
 Todos os direitos reservados. Ver `LICENSE`.
+
+## Aplicação instalável (PWA)
+- `manifest.webmanifest` e os ícones permitem instalar o MetaFlux no ecrã inicial do telemóvel ou do computador (botão "Instalar app").
+- `sw.js` guarda a aplicação no aparelho, por isso abre e funciona sem internet. Os dados já estavam guardados localmente.
+- Ao publicar uma alteração, aumente a constante `VERSION` em `sw.js` para os utilizadores receberem a nova versão.
